@@ -1,0 +1,6 @@
+interface:
+  display_name: "EVF Stock Skill"
+  short_description: "盘前、盘中、复盘和订单流交易分析"
+  default_prompt: "Use $evf-stock-skill to analyze A-share market action, holdings, and intraday trading plans."
+policy:
+  allow_implicit_invocation: true

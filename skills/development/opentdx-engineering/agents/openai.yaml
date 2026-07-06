@@ -1,0 +1,7 @@
+interface:
+  display_name: "OpenTDX工程"
+  short_description: "通达信协议、解析器和看盘系统工程指南"
+  default_prompt: "Use $opentdx-engineering to debug or extend opentdx protocol parsers, MCP tools, and viewer integrations."
+policy:
+  allow_implicit_invocation: true
+

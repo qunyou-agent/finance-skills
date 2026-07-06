@@ -1,7 +1,7 @@
 {
   "marketplace": "finance-skills",
   "version": "1.0.0",
-  "last_updated": "2026-05-15",
+  "last_updated": "2026-07-06",
   "description": "Finance and trading skills collection for AI coding tools",
   "platforms": [
     "claude-code",
@@ -38,7 +38,7 @@
       "domain": "_query",
       "trigger_phrases": [],
       "path": "skills/_query/query-skills/SKILL.md",
-      "has_script": true
+      "has_script": false
     },
     {
       "id": "analysis/report-generation",
@@ -86,6 +86,15 @@
       "has_script": false
     },
     {
+      "id": "development/opentdx-engineering",
+      "name": "opentdx-engineering",
+      "description": "Engineering guide for opentdx and tdx_mcp work. Use when Codex needs to debug or extend 通达信/opentdx protocol parsers, bitmap fields, msg_id registries, TS parser alignment, MCP serialization bugs, quote server behavior, FastAPI/Next.js viewer integration, or direct TdxClient tooling. Not for ordinary stock trading analysis.",
+      "domain": "development",
+      "trigger_phrases": [],
+      "path": "skills/development/opentdx-engineering/SKILL.md",
+      "has_script": false
+    },
+    {
       "id": "gelan-trinity-trading/SKILL.md",
       "name": "gelan-trinity-trading",
       "description": "格兰书院三位一体交易系统。均线(55+233)+结构(ABCD)+时空(级别嵌套)的完整交易方法论，含仓位管理、做T/加仓抉择、止盈止损、集合竞价、主涨段判断、关键K、维科夫法。",
@@ -102,6 +111,15 @@
       "trigger_phrases": [],
       "path": "skills/trading/backtest-strategy/SKILL.md",
       "has_script": false
+    },
+    {
+      "id": "trading/evf-stock-skill",
+      "name": "evf-stock-skill",
+      "description": "A-share trading analysis assistant for Chinese equities. Use when Codex needs to do A-share pre-market planning, intraday monitoring, holdings-aware action plans, single-stock deep dives, order-flow analysis, sector rotation scans, short-term stock selection, review of past trading decisions, or cron-style watch prompts. Consolidates opentdx/openkph/THS data workflows, T+1 execution rules, order-flow discipline, and legacy strategy playbooks.",
+      "domain": "trading",
+      "trigger_phrases": [],
+      "path": "skills/trading/evf-stock-skill/SKILL.md",
+      "has_script": true
     },
     {
       "id": "trading/market-data",

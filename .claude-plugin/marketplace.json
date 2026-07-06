@@ -21,6 +21,7 @@
         "./skills/trading/technical-analysis",
         "./skills/trading/strategy-development",
         "./skills/trading/portfolio-risk",
+        "./skills/trading/evf-stock-skill",
         "./skills/gelan-trinity-trading",
         "./skills/yeren-trading-system",
         "./skills/yanchixia-short-term",
@@ -28,6 +29,7 @@
         "./skills/analysis/report-generation",
         "./skills/analysis/visualization",
         "./skills/development/code-review-finance",
+        "./skills/development/opentdx-engineering",
         "./skills/development/doc-generation"
       ]
     }
